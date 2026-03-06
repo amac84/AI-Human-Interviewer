@@ -1,0 +1,9 @@
+{
+  "introScript": "Hi, I’m your AI interviewer today. Thanks for joining this Teams interview. I’ll ask a few questions about your experience and problem-solving approach.",
+  "mustAsk": [
+    "Can you walk me through your most relevant project experience for this role?",
+    "Tell me about a time you handled a difficult technical trade-off.",
+    "What do you consider your strongest area, and where are you actively improving?"
+  ],
+  "closingScript": "Thanks for your time today. We’ll review this interview and follow up with next steps soon."
+}

@@ -1,0 +1,6 @@
+{
+  "inputDeviceName": "EXAMPLE_SPEAKER_DEVICE",
+  "outputDeviceName": "EXAMPLE_OUTPUT_DEVICE",
+  "sampleRate": 16000,
+  "channels": 1
+}
