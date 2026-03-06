@@ -1,0 +1,23 @@
+{
+  "name": "@ai-interviewer/runner",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "ai-interviewer": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "lint": "tsc -p tsconfig.json --noEmit",
+    "cli": "tsx src/cli.ts"
+  },
+  "dependencies": {
+    "@ai-interviewer/adapter-local": "0.1.0",
+    "@ai-interviewer/adapter-windows-teams-desktop": "0.1.0",
+    "@ai-interviewer/core": "0.1.0",
+    "@ai-interviewer/provider-elevenlabs": "0.1.0",
+    "@ai-interviewer/provider-heygen": "0.1.0"
+  }
+}

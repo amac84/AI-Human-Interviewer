@@ -1,0 +1,30 @@
+{
+  "name": "ai-human-interviewer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Teams-first AI interviewer MVP for dedicated Windows desktop runtime.",
+  "workspaces": [
+    "apps/*",
+    "packages/*",
+    "packages/providers/*",
+    "packages/adapters/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace @ai-interviewer/core && npm run build --workspace @ai-interviewer/provider-elevenlabs && npm run build --workspace @ai-interviewer/provider-heygen && npm run build --workspace @ai-interviewer/adapter-local && npm run build --workspace @ai-interviewer/adapter-windows-teams-desktop && npm run build --workspace @ai-interviewer/runner",
+    "test": "npm run test --workspace @ai-interviewer/core",
+    "lint": "npm run lint --workspace @ai-interviewer/core && npm run lint --workspace @ai-interviewer/provider-elevenlabs && npm run lint --workspace @ai-interviewer/provider-heygen && npm run lint --workspace @ai-interviewer/adapter-local && npm run lint --workspace @ai-interviewer/adapter-windows-teams-desktop && npm run lint --workspace @ai-interviewer/runner",
+    "cli": "npm run cli --workspace @ai-interviewer/runner --",
+    "check-devices": "tsx scripts/check-devices.ts",
+    "test-audio": "tsx scripts/test-audio.ts"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "@types/ws": "^8.5.14",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2",
+    "vitest": "^3.0.8"
+  }
+}
